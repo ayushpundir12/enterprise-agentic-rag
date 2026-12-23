@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+pydantic-settings
+
+langgraph
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-groq
+langchain-huggingface
+langchain-community>=0.3.0
+langchain-openai
+langchain-tavily
+langchain-pinecone>=0.2.0
+langchain-text-splitters
+
+# Removed standalone unpinned `pinecone` — langchain-pinecone pulls the exact compatible version automatically.
+openai
+sentence-transformers
+beautifulsoup4
+
+pypdf
+python-docx
+python-dotenv
