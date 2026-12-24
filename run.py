@@ -1,5 +1,8 @@
-from app.core.config import get_settings
+from app.services.ingestion import load_file,chunk_documents
+from pathlib import Path
 
-settings=get_settings()
+docs=load_file(Path("data/sample_kb/company_it_handbook.md"))
 
-print(f"GROQ MODEL NAME{settings.groq_model}")
+docs=chunk_documents(docs)
+
+print(len(docs))
